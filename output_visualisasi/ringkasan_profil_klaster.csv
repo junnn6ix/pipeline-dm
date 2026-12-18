@@ -1,0 +1,4 @@
+cluster,kategori_kerawanan,jumlah_kecamatan,rata_tanah_longsor,rata_angin_kencang,rata_banjir_total,rata_total_kejadian,rata_silhouette
+0,Klaster 0: Rawan Rendah-Sedang,24,16.75,3.96,1.21,22.67,0.54
+1,Klaster 1: Rawan Tinggi (Dominan Banjir),3,8.0,5.33,13.33,28.67,0.29
+2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin),12,44.83,9.58,1.75,57.17,0.19

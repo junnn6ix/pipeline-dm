@@ -1,0 +1,40 @@
+bps_kode_kecamatan,bps_nama_kecamatan,tanah_longsor,angin_kencang,banjir,kekeringan,banjir_bandang,gempa_bumi,banjir_total,total_kejadian,silhouette_sample,cluster,kategori_kerawanan
+3206231,SUKAHENING,37,3,2,1,0,0,2,43,0.2985,0,Klaster 0: Rawan Rendah-Sedang
+3206061,PARUNGPONTENG,32,6,0,1,1,0,1,40,0.2195,0,Klaster 0: Rawan Rendah-Sedang
+3206191,SUKARAME,26,7,0,1,0,0,0,34,0.2966,0,Klaster 0: Rawan Rendah-Sedang
+3206072,CULAMEGA,31,0,0,0,1,0,1,32,0.4669,0,Klaster 0: Rawan Rendah-Sedang
+3206270,PAGERAGEUNG,23,5,2,1,0,0,2,31,0.5382,0,Klaster 0: Rawan Rendah-Sedang
+3206080,BOJONGGAMBIR,24,2,1,1,0,0,1,28,0.6003,0,Klaster 0: Rawan Rendah-Sedang
+3206140,SALOPA,20,6,2,0,0,0,2,28,0.5155,0,Klaster 0: Rawan Rendah-Sedang
+3206141,JATIWARAS,21,5,0,1,0,0,0,27,0.5664,0,Klaster 0: Rawan Rendah-Sedang
+3206150,CINEAM,20,1,2,1,0,0,2,24,0.6133,0,Klaster 0: Rawan Rendah-Sedang
+3206120,TANJUNGJAYA,22,0,0,1,0,0,0,23,0.5582,0,Klaster 0: Rawan Rendah-Sedang
+3206211,SARIWANGI,19,3,1,0,0,0,1,23,0.6615,0,Klaster 0: Rawan Rendah-Sedang
+3206210,LEUWISARI,14,7,0,0,0,0,0,21,0.5001,0,Klaster 0: Rawan Rendah-Sedang
+3206190,SINGAPARNA,14,3,1,1,1,0,2,20,0.6776,0,Klaster 0: Rawan Rendah-Sedang
+3206071,BOJONGASIH,13,3,1,2,0,0,1,19,0.6897,0,Klaster 0: Rawan Rendah-Sedang
+3206212,PADAKEMBANG,10,9,0,0,0,0,0,19,0.3378,0,Klaster 0: Rawan Rendah-Sedang
+3206261,KADIPATEN,10,7,1,1,0,0,1,19,0.5265,0,Klaster 0: Rawan Rendah-Sedang
+3206240,RAJAPOLAH,12,3,1,1,0,0,1,17,0.6891,0,Klaster 0: Rawan Rendah-Sedang
+3206070,BANTARKALONG,13,1,2,0,0,0,2,16,0.6407,0,Klaster 0: Rawan Rendah-Sedang
+3206192,MANGUNREJA,10,6,0,0,0,0,0,16,0.5848,0,Klaster 0: Rawan Rendah-Sedang
+3206221,SUKARATU,6,5,1,1,3,0,4,16,0.4939,0,Klaster 0: Rawan Rendah-Sedang
+3206250,JAMANIS,9,1,3,1,0,0,3,14,0.5911,0,Klaster 0: Rawan Rendah-Sedang
+3206030,CIKALONG,3,4,3,0,0,2,3,12,0.5773,0,Klaster 0: Rawan Rendah-Sedang
+3206151,KARANGJAYA,8,3,0,1,0,0,0,12,0.6571,0,Klaster 0: Rawan Rendah-Sedang
+3206040,PANCATENGAH,5,5,0,0,0,0,0,10,0.6129,0,Klaster 0: Rawan Rendah-Sedang
+3206010,CIPATUJAH,12,7,8,1,1,3,9,32,0.1701,1,Klaster 1: Rawan Tinggi (Dominan Banjir)
+3206020,KARANGNUNGGAL,11,5,10,1,0,0,10,27,0.2853,1,Klaster 1: Rawan Tinggi (Dominan Banjir)
+3206271,SUKARESIK,1,4,21,1,0,0,21,27,0.413,1,Klaster 1: Rawan Tinggi (Dominan Banjir)
+3206110,SALAWU,89,15,1,0,3,2,4,110,0.325,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206230,CISAYONG,52,7,7,1,1,0,8,68,0.1655,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206090,SODONGHILIR,59,6,1,1,0,0,1,67,0.2757,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206200,CIGALONTANG,53,9,0,1,0,0,0,63,0.371,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206100,TARAJU,47,5,0,1,0,0,0,53,0.0593,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206111,PUSPAHIANG,43,6,0,1,1,0,1,51,0.0899,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206161,GUNUNGTANJUNG,39,9,0,1,1,0,1,50,0.2616,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206060,CIBALONG,40,5,2,0,0,0,2,47,-0.1236,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206160,MANONJAYA,34,10,2,1,0,0,2,47,0.2214,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206050,CIKATOMAS,34,10,1,1,0,0,1,46,0.2188,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206130,SUKARAJA,27,17,0,1,0,0,0,45,0.2382,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
+3206260,CIAWI,21,16,1,1,0,0,1,39,0.1872,2,Klaster 2: Rawan Tinggi (Dominan Longsor & Angin)
